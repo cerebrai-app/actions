@@ -87,7 +87,7 @@ runs:
 
     - name: Write the notes with Claude Code
       if: ${{ steps.range.outputs.skip != 'true' }}
-      uses: anthropics/claude-code-action@5a856893345e332afa621934082d8c660c26d689 # v1.0.282
+      uses: anthropics/claude-code-action@b316733c35db57a22f891345e735bf74e2ed4ac8 # v1.0.291
       env:
         GH_TOKEN: ${{ inputs.github-token }}
       with:
