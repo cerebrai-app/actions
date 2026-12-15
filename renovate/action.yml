@@ -54,7 +54,7 @@ runs:
         # The Renovate image runs with the app token, so it is pinned by digest.
         # Renovate updates the version and digest together (see renovate.json).
         # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate versioning=semver
-        renovate-version: 44.252.7@sha256:da2082c34a7e8aee0fbf50122d71a052ba32ea5f51aeded502b742ad7bc9d5a2
+        renovate-version: 45.37.0@sha256:f9d5b33e15e2fe900d2a1d10bb4d88e969e6c83a00c49157d5795bb2419f32a4
       env:
         RENOVATE_REPOSITORIES: ${{ github.repository }}
         RENOVATE_ONBOARDING: 'false'
